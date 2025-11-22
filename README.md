@@ -94,6 +94,22 @@ Servicios incluidos:
 
 ### GET /api/v1/calculator/history
 
+---
+## 📘 Swagger (OpenAPI)
+
+Puedes visualizar toda la documentación de la API aquí:
+
+👉 **http://localhost:8080/swagger-ui.html**  
+👉 **http://localhost:8080/swagger-ui/index.html**
+
+Incluye:
+
+- Modelos
+- Ejemplos de request/response
+- Pruebas directas desde el navegador
+
+---
+
 ## 🧪 Tests
 ```
 ./gradlew test
